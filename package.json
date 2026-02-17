@@ -1,0 +1,24 @@
+{
+  "name": "fsd-precommit",
+  "version": "1.0.0",
+  "description": "Pre-commit hooks configuration",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "pre-commit",
+    "hooks",
+    "git"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "husky": "^8.0.0",
+    "lint-staged": "^13.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
+
